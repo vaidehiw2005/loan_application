@@ -55,6 +55,6 @@ Project structure highlights
 - Store: `src/stores/useLoanFormStore.ts`
 - Persistence utilities: `src/utils/persistence.ts`, `src/utils/crypto.ts`
 
-Want more?
+Want more???
 
 I can expand test coverage (accessibility, keyboard navigation, network failure and stress tests), add CI config, or prepare a production build pipeline. Tell me which you'd like next.
