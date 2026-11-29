@@ -45,7 +45,7 @@ Notes
 - Sensitive data is masked in the UI and not logged to console.
 - Cypress specs are under `cypress/e2e` and include a basic happy path and resume test.
 
-Project structure highlights
+# Project structure highlights
 
 - Entry: `src/main.tsx`
 - Wizard core: `src/components/Wizard.tsx`
